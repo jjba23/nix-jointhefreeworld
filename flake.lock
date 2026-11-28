@@ -473,7 +473,9 @@
         "sift": "sift",
         "skapa": "skapa",
         "veritas": "veritas",
-        "whelk": "whelk"
+        "whelk": "whelk",
+        "whelk-bar": "whelk-bar",
+        "whelk-launcher": "whelk-launcher"
       }
     },
     "scriba": {
@@ -597,18 +599,52 @@
     "whelk": {
       "flake": false,
       "locked": {
-        "lastModified": 1795874983,
-        "narHash": "sha256-tHgp+A+8TFrIpoZFKUGPCJ399KBj2IHxFo3MYTsaFA4=",
-        "ref": "refs/tags/v0.54.0",
-        "rev": "43423b326fd0eff516d56cf7606ca8991a34f077",
-        "revCount": 213,
+        "lastModified": 1795881806,
+        "narHash": "sha256-lkSkwpCV68xRiiAuKbM/Ys7gxXoO8OCTVKbzzJYJONk=",
+        "ref": "refs/tags/v0.55.0",
+        "rev": "41ace94437af0258595f9f18d177f071e3a31311",
+        "revCount": 214,
         "type": "git",
         "url": "https://github.com/jjba23/whelk"
       },
       "original": {
-        "ref": "refs/tags/v0.54.0",
+        "ref": "refs/tags/v0.55.0",
         "type": "git",
         "url": "https://github.com/jjba23/whelk"
+      }
+    },
+    "whelk-bar": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1795881109,
+        "narHash": "sha256-VvZVkf+CV0F0J4klNYahy4WIB07NoFKJoJ86x5WedVQ=",
+        "ref": "refs/tags/v0.1.0",
+        "rev": "8d9b82f35abf198bbb090f10efd0104f55ea42f1",
+        "revCount": 1,
+        "type": "git",
+        "url": "https://github.com/jjba23/whelk-bar"
+      },
+      "original": {
+        "ref": "refs/tags/v0.1.0",
+        "type": "git",
+        "url": "https://github.com/jjba23/whelk-bar"
+      }
+    },
+    "whelk-launcher": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1795881110,
+        "narHash": "sha256-7vSBa6KUtgU/Jp4iiqzBS/iMt637NXWihXGvbQCWt8Y=",
+        "ref": "refs/tags/v0.1.0",
+        "rev": "2c5b5bca652ac528cf55991c6954d549a9444fed",
+        "revCount": 1,
+        "type": "git",
+        "url": "https://github.com/jjba23/whelk-launcher"
+      },
+      "original": {
+        "ref": "refs/tags/v0.1.0",
+        "type": "git",
+        "url": "https://github.com/jjba23/whelk-launcher"
       }
     }
   },

@@ -34,8 +34,10 @@
     # behind on Codeberg; heks-toon is still developed on Codeberg alone.
     araneola = { url = "git+https://github.com/jjba23/araneola?ref=refs/tags/v0.2.11"; flake = false; };
     bewaking = { url = "git+https://github.com/jjba23/bewaking?ref=refs/tags/v0.5.12"; flake = false; };
+    bibelot = { url = "git+https://github.com/jjba23/bibelot?ref=refs/tags/v0.1.0"; flake = false; };
     dokgen = { url = "git+https://github.com/jjba23/guile-dokgen?ref=refs/tags/v0.12.0"; flake = false; };
     ggg = { url = "git+https://github.com/jjba23/ggg?ref=refs/tags/v2.1.5"; flake = false; };
+    hasp = { url = "git+https://github.com/jjba23/hasp?ref=refs/tags/v0.1.1"; flake = false; };
     heks-toon = { url = "git+https://codeberg.org/jjba23/heks-toon?ref=refs/tags/v0.3.9"; flake = false; };
     hygguile = { url = "git+https://github.com/jjba23/hygguile?ref=refs/tags/v2.8.11"; flake = false; };
     iter-vitae = { url = "git+https://github.com/jjba23/iter-vitae?ref=refs/tags/v1.5.7"; flake = false; };
@@ -50,7 +52,7 @@
     sift = { url = "git+https://github.com/jjba23/sift?ref=refs/tags/v1.39.6"; flake = false; };
     skapa = { url = "git+https://github.com/jjba23/skapa?ref=refs/tags/v0.0.21"; flake = false; };
     veritas = { url = "git+https://github.com/jjba23/veritas?ref=refs/tags/v1.6.0"; flake = false; };
-    whelk = { url = "git+https://github.com/jjba23/whelk?ref=refs/tags/v0.53.0"; flake = false; };
+    whelk = { url = "git+https://github.com/jjba23/whelk?ref=refs/tags/v0.54.0"; flake = false; };
   };
 
   outputs = { self, nixpkgs, guile-deps, emacs, ... }@inputs:
@@ -73,6 +75,7 @@
       # adding a second package under a different name.
       sources = {
         araneola = { repo = "araneola"; expr = "default.nix"; };
+        bibelot = { repo = "bibelot"; expr = "default.nix"; };
         ggg = { repo = "ggg"; expr = "default.nix"; };
         guile-bewaking = { repo = "bewaking"; expr = "default.nix"; };
         guile-dokgen = { repo = "dokgen"; expr = "default.nix"; };
@@ -82,6 +85,7 @@
         guile-orgwebalchemy = { repo = "orgwebalchemy"; expr = "default.nix"; };
         guile-scriba = { repo = "scriba"; expr = "default.nix"; };
         guile-veritas = { repo = "veritas"; expr = "default.nix"; };
+        hasp = { repo = "hasp"; expr = "default.nix"; };
         heks-toon = { repo = "heks-toon"; expr = "package.nix"; };
         iter-vitae = { repo = "iter-vitae"; expr = "default.nix"; };
         lambdock = { repo = "lambdock"; expr = "package.nix"; };
@@ -90,7 +94,7 @@
         mutastructura = { repo = "mutastructura"; expr = "default.nix"; };
         sift = { repo = "sift"; expr = "default.nix"; };
         skapa = { repo = "skapa"; expr = "default.nix"; };
-        whelk = { repo = "whelk"; expr = "default.nix"; };
+        whelk = { repo = "whelk"; expr = "default.nix"; args = { hasp = "hasp"; }; };
       };
 
       # The names the other two flakes own, so that this one can list their
@@ -118,6 +122,7 @@
         "araneola"
         "guile-dokgen"
         "ggg"
+        "hasp"
         "heks-toon"
         "iter-vitae"
         "lambdock"
@@ -133,7 +138,11 @@
       # for the package, which is what lets the overlay replace a nixpkgs copy
       # instead of sitting beside it.
       buildProject = final: name:
-        final.callPackage "${inputs.${sources.${name}.repo}}/${sources.${name}.expr}" { };
+        let
+          source = sources.${name};
+          args = lib.mapAttrs (_: dependency: final.${dependency}) (source.args or { });
+        in
+        final.callPackage "${inputs.${source.repo}}/${source.expr}" args;
 
       # Everything this flake adds to nixpkgs: the dependencies, through the
       # guile-deps flake's overlay so their expression has exactly one home, and

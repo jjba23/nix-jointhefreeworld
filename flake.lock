@@ -34,6 +34,23 @@
         "url": "https://github.com/jjba23/bewaking"
       }
     },
+    "bibelot": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1795875565,
+        "narHash": "sha256-7IHxjvVTtR6UVAwXFR0tZjYUrAlVLTp6WCHXAZvVO2g=",
+        "ref": "refs/tags/v0.1.0",
+        "rev": "8190f2ac079cebc3312dbcf31fa13b99951da963",
+        "revCount": 5,
+        "type": "git",
+        "url": "https://github.com/jjba23/bibelot"
+      },
+      "original": {
+        "ref": "refs/tags/v0.1.0",
+        "type": "git",
+        "url": "https://github.com/jjba23/bibelot"
+      }
+    },
     "dokgen": {
       "flake": false,
       "locked": {
@@ -193,6 +210,23 @@
         "ref": "guile-uuid-init",
         "repo": "nixpkgs",
         "type": "github"
+      }
+    },
+    "hasp": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1795876751,
+        "narHash": "sha256-hAg5dBYP5UTIGzEhCQjhFDQ2M+THB8toGJYKSenzTrA=",
+        "ref": "refs/tags/v0.1.1",
+        "rev": "28d2be7abdbecda6bebbaf940ebed402f7eb8af5",
+        "revCount": 6,
+        "type": "git",
+        "url": "https://github.com/jjba23/hasp"
+      },
+      "original": {
+        "ref": "refs/tags/v0.1.1",
+        "type": "git",
+        "url": "https://github.com/jjba23/hasp"
       }
     },
     "heks-toon": {
@@ -418,10 +452,12 @@
       "inputs": {
         "araneola": "araneola",
         "bewaking": "bewaking",
+        "bibelot": "bibelot",
         "dokgen": "dokgen",
         "emacs": "emacs",
         "ggg": "ggg",
         "guile-deps": "guile-deps",
+        "hasp": "hasp",
         "heks-toon": "heks-toon",
         "hygguile": "hygguile",
         "iter-vitae": "iter-vitae",
@@ -512,7 +548,7 @@
       "flake": false,
       "locked": {
         "lastModified": 1795562192,
-        "narHash": "sha256-ZwP9Ye/DkFsAXdariCP/FvuLauqxl0ylUMjo2YQHaNE=",
+        "narHash": "sha256-uFcaoL0p2fLcCZCRQUMXyz6b12TtQmR7Nwq0XfH5HiQ=",
         "ref": "refs/tags/v1.6.0",
         "rev": "66bee4e02c407e7f2c289f9db9cc8abf11323f5d",
         "revCount": 310,
@@ -561,16 +597,16 @@
     "whelk": {
       "flake": false,
       "locked": {
-        "lastModified": 1795544809,
-        "narHash": "sha256-5w1RGRwGoLP5EltMLrtmRg/ycwzRb56PQyVZLwbLvjI=",
-        "ref": "refs/tags/v0.53.0",
-        "rev": "6c7b199f53305ba51d0271ed2532ab4560fa7b25",
-        "revCount": 207,
+        "lastModified": 1795874983,
+        "narHash": "sha256-tHgp+A+8TFrIpoZFKUGPCJ399KBj2IHxFo3MYTsaFA4=",
+        "ref": "refs/tags/v0.54.0",
+        "rev": "43423b326fd0eff516d56cf7606ca8991a34f077",
+        "revCount": 213,
         "type": "git",
         "url": "https://github.com/jjba23/whelk"
       },
       "original": {
-        "ref": "refs/tags/v0.53.0",
+        "ref": "refs/tags/v0.54.0",
         "type": "git",
         "url": "https://github.com/jjba23/whelk"
       }

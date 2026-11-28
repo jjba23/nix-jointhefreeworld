@@ -1,7 +1,7 @@
 # Vision
 
-`nix-jointhefreeworld` is one flake carrying twenty-seven packages: ten Guile
-programs, seven Guile libraries, five Emacs packages, and the five Guile
+`nix-jointhefreeworld` is one flake carrying thirty-one packages: thirteen
+programs, eight Guile libraries, five Emacs packages, and the five Guile
 dependencies nixpkgs has no package for. Its direction is to be the smallest
 possible amount of packaging that makes a set of independent repositories
 installable together — a set that owns *pins* and never owns *build recipes* —
@@ -11,8 +11,8 @@ that `nix flake check` verifies the set is true of the Emacs half only.
 
 ## Where nix-jointhefreeworld is today
 
-Three flakes, each with its own lock. The root `flake.nix` declares sixteen
-`flake = false` inputs — one per Guile project, pinned either to a tag or to a
+Three flakes, each with its own lock. The root `flake.nix` declares twenty-one
+`flake = false` inputs — one per project, pinned either to a tag or to a
 branch — and follows two halves: `guile-deps/` (the five nixpkgs branches) and
 `emacs/` (the five elisp repositories). `inputs.nixpkgs.follows` keeps all three
 on one nixpkgs, and `?dir=emacs` lets an Emacs configuration fetch five small
@@ -58,7 +58,7 @@ reported as stale rather than kept quiet.
    set feel like a distribution instead of a build.
 2. **The set can be developed in, not only installed from.** There is no
    `devShells` output and no `formatter`, so `nix develop` and `nix fmt` do not
-   work in the repository that packages twenty-seven projects. Both are outputs
+   work in the repository that packages thirty-one projects. Both are outputs
    this flake should have had from the start.
 3. **`nix flake check` means every suite of every project.** Today it builds the
    whole set and runs the five Emacs ERT suites, explicitly, from source. The
@@ -91,7 +91,7 @@ reported as stale rather than kept quiet.
   suites would make `nix flake check` run what the README claims. The hard part is
   that each project's suite needs its own environment — a `migrations` directory, a
   SQLite file, a `runtime-path` — so this is a table of invocations.
-- **A licence check.** The README has a licence column for twenty-seven packages
+- **A licence check.** The README has a licence column for thirty-one packages
   and nothing verifies it. A `checks` entry asserting that every package declares
   `meta.license`, that none is unfree, and that each matches the table, would keep
   a claim that currently rests on care.
@@ -109,11 +109,11 @@ reported as stale rather than kept quiet.
   omits the Wayland programs. Speculative: `checks` is a set, and a set cannot say
   what is not in it without a wrapper.
 - **A `sbom` per release**, generated from the closure, so "which of these
-  twenty-seven projects is in my system, at which revision" is answerable from an
+  thirty-one projects is in my system, at which revision" is answerable from an
   artefact rather than from a lock file. Speculative, and only worth it if a
   consumer asks.
-- **A per-package documentation index** — the manual page or `--help` for the ten
-  programs, the module list for the seven libraries — generated from the built
+- **A per-package documentation index** — the manual page or `--help` for the thirteen
+  programs, the module list for the eight libraries — generated from the built
   derivations rather than written by hand.
 
 ## Contributions that would move the needle
@@ -129,7 +129,7 @@ reported as stale rather than kept quiet.
    flake's `testChecksFor` is the pattern to copy — including the `HOME=$PWD`
    detail that catches everyone once.
 4. **The licence check.** Small, deterministic, and it protects a README table that
-   twenty-seven packages depend on being right.
+   thirty-one packages depend on being right.
 5. **`maak check-upstream`.** It reuses the machinery `maak.scm` already has —
    `ls-remote`, version comparison, the report shape — to shrink the fork, the only
    part of this repository meant to go away.
@@ -170,7 +170,7 @@ treats an unpackagable release as a documented hold** rather than a failed run.
 ## In the long run
 
 **A set that owns pins and nothing else stays small.** The bet is on the
-`flake = false` + `callPackage` arrangement: twenty-seven packages with no build
+`flake = false` + `callPackage` arrangement: thirty-one packages with no build
 recipe here at all, and so no way for a recipe here to be wrong about a project
 over there. Anything that would put a derivation in this tree — a patch, an
 override, a `postInstall` — is a small defeat of that idea, paid for by fixing the

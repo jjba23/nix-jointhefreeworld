@@ -599,16 +599,16 @@
     "whelk": {
       "flake": false,
       "locked": {
-        "lastModified": 1795881806,
-        "narHash": "sha256-lkSkwpCV68xRiiAuKbM/Ys7gxXoO8OCTVKbzzJYJONk=",
-        "ref": "refs/tags/v0.55.0",
-        "rev": "41ace94437af0258595f9f18d177f071e3a31311",
-        "revCount": 214,
+        "lastModified": 1795886102,
+        "narHash": "sha256-SwJQIEithbpAx//9Ls4/VjiPIn5QvTvhVHn6vgokdkE=",
+        "ref": "refs/tags/v0.56.0",
+        "rev": "c7c773c07e9af9df6e3979070725ecf7cc4f1e84",
+        "revCount": 215,
         "type": "git",
         "url": "https://github.com/jjba23/whelk"
       },
       "original": {
-        "ref": "refs/tags/v0.55.0",
+        "ref": "refs/tags/v0.56.0",
         "type": "git",
         "url": "https://github.com/jjba23/whelk"
       }
@@ -616,16 +616,16 @@
     "whelk-bar": {
       "flake": false,
       "locked": {
-        "lastModified": 1795881109,
-        "narHash": "sha256-VvZVkf+CV0F0J4klNYahy4WIB07NoFKJoJ86x5WedVQ=",
-        "ref": "refs/tags/v0.1.0",
-        "rev": "8d9b82f35abf198bbb090f10efd0104f55ea42f1",
-        "revCount": 1,
+        "lastModified": 1795885790,
+        "narHash": "sha256-bS1zM4yDkVFunGoeeIaPTAn+qnFCT3CKw+O/j71ny/w=",
+        "ref": "refs/tags/v0.2.0",
+        "rev": "59995c6c675cc9cf82bec3114fe3a13db58ce0ec",
+        "revCount": 2,
         "type": "git",
         "url": "https://github.com/jjba23/whelk-bar"
       },
       "original": {
-        "ref": "refs/tags/v0.1.0",
+        "ref": "refs/tags/v0.2.0",
         "type": "git",
         "url": "https://github.com/jjba23/whelk-bar"
       }

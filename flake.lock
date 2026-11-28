@@ -123,6 +123,23 @@
       },
       "parent": []
     },
+    "flit": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1795892283,
+        "narHash": "sha256-GG/ZB+iN+USvLBOrJV/UB9w3HOODRnRB6wCEqYFsx5Y=",
+        "ref": "refs/tags/v0.2.0",
+        "rev": "aab8c14567646df612dd500984cd1d647977e455",
+        "revCount": 2,
+        "type": "git",
+        "url": "https://github.com/jjba23/flit"
+      },
+      "original": {
+        "ref": "refs/tags/v0.2.0",
+        "type": "git",
+        "url": "https://github.com/jjba23/flit"
+      }
+    },
     "ggg": {
       "flake": false,
       "locked": {
@@ -508,6 +525,7 @@
         "dokgen": "dokgen",
         "dusk": "dusk",
         "emacs": "emacs",
+        "flit": "flit",
         "ggg": "ggg",
         "guile-deps": "guile-deps",
         "hasp": "hasp",
@@ -525,11 +543,10 @@
         "orgwebalchemy": "orgwebalchemy",
         "scriba": "scriba",
         "sift": "sift",
+        "sill": "sill",
         "skapa": "skapa",
         "veritas": "veritas",
-        "whelk": "whelk",
-        "whelk-bar": "whelk-bar",
-        "whelk-launcher": "whelk-launcher"
+        "whelk": "whelk"
       }
     },
     "scriba": {
@@ -564,6 +581,23 @@
         "ref": "refs/tags/v1.39.6",
         "type": "git",
         "url": "https://github.com/jjba23/sift"
+      }
+    },
+    "sill": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1795892265,
+        "narHash": "sha256-elYxxIno17OK/XV53vDlR1StIThvMbR8EucDTuMlByk=",
+        "ref": "refs/tags/v0.3.0",
+        "rev": "9b9bb104ba54a1fb88b168a21d3a77bc6fd95d88",
+        "revCount": 3,
+        "type": "git",
+        "url": "https://github.com/jjba23/sill"
+      },
+      "original": {
+        "ref": "refs/tags/v0.3.0",
+        "type": "git",
+        "url": "https://github.com/jjba23/sill"
       }
     },
     "skapa": {
@@ -653,52 +687,18 @@
     "whelk": {
       "flake": false,
       "locked": {
-        "lastModified": 1795886102,
-        "narHash": "sha256-SwJQIEithbpAx//9Ls4/VjiPIn5QvTvhVHn6vgokdkE=",
-        "ref": "refs/tags/v0.56.0",
-        "rev": "c7c773c07e9af9df6e3979070725ecf7cc4f1e84",
-        "revCount": 215,
+        "lastModified": 1795892327,
+        "narHash": "sha256-4p5c0UTHchlPda2v1a+hHPe6T+T3aI1/ABuiJ4hm4FQ=",
+        "ref": "refs/tags/v0.57.0",
+        "rev": "758fa2f96a9a6d71862341a21c485397cb4b976b",
+        "revCount": 216,
         "type": "git",
         "url": "https://github.com/jjba23/whelk"
       },
       "original": {
-        "ref": "refs/tags/v0.56.0",
+        "ref": "refs/tags/v0.57.0",
         "type": "git",
         "url": "https://github.com/jjba23/whelk"
-      }
-    },
-    "whelk-bar": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1795885790,
-        "narHash": "sha256-bS1zM4yDkVFunGoeeIaPTAn+qnFCT3CKw+O/j71ny/w=",
-        "ref": "refs/tags/v0.2.0",
-        "rev": "59995c6c675cc9cf82bec3114fe3a13db58ce0ec",
-        "revCount": 2,
-        "type": "git",
-        "url": "https://github.com/jjba23/whelk-bar"
-      },
-      "original": {
-        "ref": "refs/tags/v0.2.0",
-        "type": "git",
-        "url": "https://github.com/jjba23/whelk-bar"
-      }
-    },
-    "whelk-launcher": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1795881110,
-        "narHash": "sha256-7vSBa6KUtgU/Jp4iiqzBS/iMt637NXWihXGvbQCWt8Y=",
-        "ref": "refs/tags/v0.1.0",
-        "rev": "2c5b5bca652ac528cf55991c6954d549a9444fed",
-        "revCount": 1,
-        "type": "git",
-        "url": "https://github.com/jjba23/whelk-launcher"
-      },
-      "original": {
-        "ref": "refs/tags/v0.1.0",
-        "type": "git",
-        "url": "https://github.com/jjba23/whelk-launcher"
       }
     }
   },

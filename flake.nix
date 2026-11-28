@@ -55,9 +55,9 @@
     sift = { url = "git+https://github.com/jjba23/sift?ref=refs/tags/v1.39.6"; flake = false; };
     skapa = { url = "git+https://github.com/jjba23/skapa?ref=refs/tags/v0.0.21"; flake = false; };
     veritas = { url = "git+https://github.com/jjba23/veritas?ref=refs/tags/v1.6.0"; flake = false; };
-    whelk = { url = "git+https://github.com/jjba23/whelk?ref=refs/tags/v0.56.0"; flake = false; };
-    whelk-bar = { url = "git+https://github.com/jjba23/whelk-bar?ref=refs/tags/v0.2.0"; flake = false; };
-    whelk-launcher = { url = "git+https://github.com/jjba23/whelk-launcher?ref=refs/tags/v0.1.0"; flake = false; };
+    whelk = { url = "git+https://github.com/jjba23/whelk?ref=refs/tags/v0.57.0"; flake = false; };
+    sill = { url = "git+https://github.com/jjba23/sill?ref=refs/tags/v0.3.0"; flake = false; };
+    flit = { url = "git+https://github.com/jjba23/flit?ref=refs/tags/v0.2.0"; flake = false; };
   };
 
   outputs = { self, nixpkgs, guile-deps, emacs, ... }@inputs:
@@ -103,8 +103,8 @@
         sift = { repo = "sift"; expr = "default.nix"; };
         skapa = { repo = "skapa"; expr = "default.nix"; };
         whelk = { repo = "whelk"; expr = "default.nix"; args = { hasp = "hasp"; }; };
-        whelk-bar = { repo = "whelk-bar"; expr = "default.nix"; };
-        whelk-launcher = { repo = "whelk-launcher"; expr = "default.nix"; };
+        sill = { repo = "sill"; expr = "default.nix"; };
+        flit = { repo = "flit"; expr = "default.nix"; };
       };
 
       # The names the other two flakes own, so that this one can list their

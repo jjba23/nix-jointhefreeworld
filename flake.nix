@@ -35,7 +35,7 @@
     araneola = { url = "git+https://github.com/jjba23/araneola?ref=refs/tags/v0.2.11"; flake = false; };
     bewaking = { url = "git+https://github.com/jjba23/bewaking?ref=refs/tags/v0.5.12"; flake = false; };
     bibelot = { url = "git+https://github.com/jjba23/bibelot?ref=refs/tags/v0.1.0"; flake = false; };
-    chime = { url = "git+https://github.com/jjba23/chime?ref=refs/tags/v0.1.0"; flake = false; };
+    chime = { url = "git+https://github.com/jjba23/chime?ref=refs/tags/v0.1.1"; flake = false; };
     dusk = { url = "git+https://github.com/jjba23/dusk?ref=refs/tags/v0.1.0"; flake = false; };
     dokgen = { url = "git+https://github.com/jjba23/guile-dokgen?ref=refs/tags/v0.12.0"; flake = false; };
     ggg = { url = "git+https://github.com/jjba23/ggg?ref=refs/tags/v2.1.5"; flake = false; };

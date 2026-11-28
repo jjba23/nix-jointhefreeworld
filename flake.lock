@@ -54,16 +54,16 @@
     "chime": {
       "flake": false,
       "locked": {
-        "lastModified": 1795890591,
-        "narHash": "sha256-64qENaWgWihv03D2474t5pwOH981BGbynl9hb3w/LVc=",
-        "ref": "refs/tags/v0.1.0",
-        "rev": "c5e1b89ceda2b901e9c24be8e21c5d5230c5f829",
-        "revCount": 1,
+        "lastModified": 1795891560,
+        "narHash": "sha256-Te6+j5OAWmcCFPP6n2IAi/aFaCpTMLSXPVknr4CYa9M=",
+        "ref": "refs/tags/v0.1.1",
+        "rev": "eceaf7d8a39c9f8064971021843b7a2f265b1a69",
+        "revCount": 2,
         "type": "git",
         "url": "https://github.com/jjba23/chime"
       },
       "original": {
-        "ref": "refs/tags/v0.1.0",
+        "ref": "refs/tags/v0.1.1",
         "type": "git",
         "url": "https://github.com/jjba23/chime"
       }

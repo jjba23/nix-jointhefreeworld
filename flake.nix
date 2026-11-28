@@ -35,6 +35,8 @@
     araneola = { url = "git+https://github.com/jjba23/araneola?ref=refs/tags/v0.2.11"; flake = false; };
     bewaking = { url = "git+https://github.com/jjba23/bewaking?ref=refs/tags/v0.5.12"; flake = false; };
     bibelot = { url = "git+https://github.com/jjba23/bibelot?ref=refs/tags/v0.1.0"; flake = false; };
+    chime = { url = "git+https://github.com/jjba23/chime?ref=refs/tags/v0.1.0"; flake = false; };
+    dusk = { url = "git+https://github.com/jjba23/dusk?ref=refs/tags/v0.1.0"; flake = false; };
     dokgen = { url = "git+https://github.com/jjba23/guile-dokgen?ref=refs/tags/v0.12.0"; flake = false; };
     ggg = { url = "git+https://github.com/jjba23/ggg?ref=refs/tags/v2.1.5"; flake = false; };
     hasp = { url = "git+https://github.com/jjba23/hasp?ref=refs/tags/v0.1.1"; flake = false; };
@@ -45,6 +47,7 @@
     lambdock = { url = "git+https://github.com/jjba23/lambdock?ref=refs/tags/v2.3.2"; flake = false; };
     lenkesamler = { url = "git+https://github.com/jjba23/lenkesamler?ref=refs/tags/v0.1.0"; flake = false; };
     maak = { url = "git+https://github.com/jjba23/maak?ref=refs/tags/v1.6.0"; flake = false; };
+    mural = { url = "git+https://github.com/jjba23/mural?ref=refs/tags/v0.1.0"; flake = false; };
     mutastructura = { url = "git+https://github.com/jjba23/mutastructura?ref=refs/tags/v0.9.16"; flake = false; };
     olive-css = { url = "git+https://github.com/jjba23/olive-css?ref=refs/tags/v2.0.5"; flake = false; };
     orgwebalchemy = { url = "git+https://github.com/jjba23/orgwebalchemy?ref=refs/tags/v1.3.5"; flake = false; };
@@ -78,6 +81,8 @@
       sources = {
         araneola = { repo = "araneola"; expr = "default.nix"; };
         bibelot = { repo = "bibelot"; expr = "default.nix"; };
+        chime = { repo = "chime"; expr = "default.nix"; };
+        dusk = { repo = "dusk"; expr = "default.nix"; };
         ggg = { repo = "ggg"; expr = "default.nix"; };
         guile-bewaking = { repo = "bewaking"; expr = "default.nix"; };
         guile-dokgen = { repo = "dokgen"; expr = "default.nix"; };
@@ -93,6 +98,7 @@
         lambdock = { repo = "lambdock"; expr = "package.nix"; };
         lenkesamler = { repo = "lenkesamler"; expr = "default.nix"; };
         maak = { repo = "maak"; expr = "default.nix"; };
+        mural = { repo = "mural"; expr = "default.nix"; };
         mutastructura = { repo = "mutastructura"; expr = "default.nix"; };
         sift = { repo = "sift"; expr = "default.nix"; };
         skapa = { repo = "skapa"; expr = "default.nix"; };
@@ -124,6 +130,8 @@
       # set to find out which ones have a `meta.mainProgram'.
       programNames = [
         "araneola"
+        "chime"
+        "dusk"
         "guile-dokgen"
         "ggg"
         "hasp"
@@ -132,6 +140,7 @@
         "lambdock"
         "lenkesamler"
         "maak"
+        "mural"
         "mutastructura"
         "sift"
         "skapa"

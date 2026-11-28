@@ -51,6 +51,23 @@
         "url": "https://github.com/jjba23/bibelot"
       }
     },
+    "chime": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1795890591,
+        "narHash": "sha256-64qENaWgWihv03D2474t5pwOH981BGbynl9hb3w/LVc=",
+        "ref": "refs/tags/v0.1.0",
+        "rev": "c5e1b89ceda2b901e9c24be8e21c5d5230c5f829",
+        "revCount": 1,
+        "type": "git",
+        "url": "https://github.com/jjba23/chime"
+      },
+      "original": {
+        "ref": "refs/tags/v0.1.0",
+        "type": "git",
+        "url": "https://github.com/jjba23/chime"
+      }
+    },
     "dokgen": {
       "flake": false,
       "locked": {
@@ -66,6 +83,23 @@
         "ref": "refs/tags/v0.12.0",
         "type": "git",
         "url": "https://github.com/jjba23/guile-dokgen"
+      }
+    },
+    "dusk": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1795890591,
+        "narHash": "sha256-W9TqYCQV3oGQDoJ4uCGkXR5us7AnS69Tj62//pAUTQc=",
+        "ref": "refs/tags/v0.1.0",
+        "rev": "3d0ad3673a1063d950e2890153af5ee679a43d56",
+        "revCount": 1,
+        "type": "git",
+        "url": "https://github.com/jjba23/dusk"
+      },
+      "original": {
+        "ref": "refs/tags/v0.1.0",
+        "type": "git",
+        "url": "https://github.com/jjba23/dusk"
       }
     },
     "emacs": {
@@ -381,6 +415,23 @@
         "url": "https://github.com/jjba23/modusregel"
       }
     },
+    "mural": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1795890591,
+        "narHash": "sha256-dJAfvRa31PDuhNiRN3p9B1BSE0opahipB5uiOiwI79Q=",
+        "ref": "refs/tags/v0.1.0",
+        "rev": "7a35bc3b0f0ecca2a37cfc41e7df725e64fe2e98",
+        "revCount": 1,
+        "type": "git",
+        "url": "https://github.com/jjba23/mural"
+      },
+      "original": {
+        "ref": "refs/tags/v0.1.0",
+        "type": "git",
+        "url": "https://github.com/jjba23/mural"
+      }
+    },
     "mutastructura": {
       "flake": false,
       "locked": {
@@ -453,7 +504,9 @@
         "araneola": "araneola",
         "bewaking": "bewaking",
         "bibelot": "bibelot",
+        "chime": "chime",
         "dokgen": "dokgen",
+        "dusk": "dusk",
         "emacs": "emacs",
         "ggg": "ggg",
         "guile-deps": "guile-deps",
@@ -465,6 +518,7 @@
         "lambdock": "lambdock",
         "lenkesamler": "lenkesamler",
         "maak": "maak",
+        "mural": "mural",
         "mutastructura": "mutastructura",
         "nixpkgs": "nixpkgs",
         "olive-css": "olive-css",

@@ -3,17 +3,18 @@
     "maak-el": {
       "flake": false,
       "locked": {
-        "lastModified": 1792923099,
-        "narHash": "sha256-bdhTYN9eS+8BfifP7BVWI+kDpbXNENyV+aUQfn7ofrg=",
-        "ref": "refs/heads/trunk",
-        "rev": "8cbae1ba5c2481de00734d318ba1f784784cffed",
-        "revCount": 19,
+        "lastModified": 1794609603,
+        "narHash": "sha256-nfeEwaPEUGdE8qpUGEogTV3RN610ZnsFbSYL8Noiqqw=",
+        "ref": "refs/tags/v0.10.4",
+        "rev": "c328b7e4e0e5d1d22d24c4516a19086a2e4d780d",
+        "revCount": 36,
         "type": "git",
-        "url": "https://codeberg.org/jjba23/maak.el"
+        "url": "https://github.com/jjba23/maak.el"
       },
       "original": {
+        "ref": "refs/tags/v0.10.4",
         "type": "git",
-        "url": "https://codeberg.org/jjba23/maak.el"
+        "url": "https://github.com/jjba23/maak.el"
       }
     },
     "modusregel": {

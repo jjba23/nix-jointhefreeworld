@@ -24,9 +24,13 @@
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
 
-    maak-el = { url = "git+https://codeberg.org/jjba23/maak.el"; flake = false; };
-    # veritas.el 0.2.5 is pinned to the commit that reads the `;; Version:'
-    # header default.nix expects and fixes the stderr and preflight failures.
+    # maak.el is on GitHub, which is where it is released now; the Codeberg
+    # copy stops at v0.9.3 and its trunk still carries the stale test whose
+    # failure held this pin back, so the pin is a tag rather than a branch and
+    # nothing has to be held.
+    maak-el = { url = "git+https://github.com/jjba23/maak.el?ref=refs/tags/v0.10.4"; flake = false; };
+    # veritas.el is pinned to the commit that reads the `;; Version:' header
+    # default.nix expects and fixes the stderr and preflight failures.
     # The v0.2.0-v0.2.4 tags still write `;;; Version:', so this pin stays on
     # the fix commit until the next release tag.
     veritas-el = { url = "git+https://github.com/jjba23/veritas.el?rev=1e181340706a54b3d4c5a898bed92e42bf11a29c"; flake = false; };

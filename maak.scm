@@ -57,9 +57,14 @@
 ;; the input's name and the reason, printed as written.  When the reason stops
 ;; being true the release moves like any other and the entry goes -- which is why
 ;; a hold that is no longer behind is reported as stale rather than kept quiet.
-(define held-pins
-  '(("maak-el"
-     . "its `maak-test-project-maak-file-is-wired' test still expects the tasks of the commit before `agents' was added, so the suite fails on trunk")))
+;;
+;; Empty today: the one entry here was `maak-el', held because the Codeberg
+;; trunk's suite still expected the tasks from before `agents' was added.  The
+;; project moved to GitHub and its v0.10.4 tag has that suite green, so the pin
+;; is a tag again and there is nothing left to hold -- emacs-veritas is pinned by
+;; commit for a different reason (its tags write a header its own default.nix
+;; does not read), which `check-updates' sees as a branch that has not moved.
+(define held-pins '())
 
 ;; Nix spells enabled features longer than a task should have to explain them;
 ;; passing them on every call means the tasks work on a machine where flakes are

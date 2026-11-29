@@ -30,34 +30,43 @@
     # the source tree is wanted: each package is built with that project's own
     # expression, so this file never restates how something is built and the
     # two cannot drift apart.  The URL follows wherever a project is developed
-    # and released: most of them moved to GitHub, and left an archived copy
-    # behind on Codeberg; heks-toon is still developed on Codeberg alone.
-    araneola = { url = "git+https://github.com/jjba23/araneola?ref=refs/tags/v0.2.11"; flake = false; };
-    bewaking = { url = "git+https://github.com/jjba23/bewaking?ref=refs/tags/v0.5.12"; flake = false; };
-    bibelot = { url = "git+https://github.com/jjba23/bibelot?ref=refs/tags/v0.1.0"; flake = false; };
-    chime = { url = "git+https://github.com/jjba23/chime?ref=refs/tags/v0.1.1"; flake = false; };
-    dusk = { url = "git+https://github.com/jjba23/dusk?ref=refs/tags/v0.1.0"; flake = false; };
+    # and released: nearly all of them are on GitHub, which is where their tags
+    # are cut, and left an archived copy behind on Codeberg; heks-toon is still
+    # developed on Codeberg alone.
+    #
+    # The input name is the project's own name, never the one it used to have,
+    # because the name is also the attribute the package lands on.  WheLK was
+    # retired rather than renamed: the bar and the launcher it carried are
+    # programs of their own now, balkr and hittir, next to the widget cards
+    # (gagn) and the wallpaper (skyla), so the shell itself is gone from here.
+    # The other renames, for the reader who arrives with an older lock: dusk is
+    # kveld, sill is balkr, flit is hittir, mural is skyla, bibelot is gagn,
+    # chime is gna and hasp is loka.
+    araneola = { url = "git+https://github.com/jjba23/araneola?ref=refs/tags/v0.2.12"; flake = false; };
+    balkr = { url = "git+https://github.com/jjba23/balkr?ref=refs/tags/v0.8.0"; flake = false; };
+    bewaking = { url = "git+https://github.com/jjba23/bewaking?ref=refs/tags/v0.5.14"; flake = false; };
     dokgen = { url = "git+https://github.com/jjba23/guile-dokgen?ref=refs/tags/v0.12.0"; flake = false; };
-    ggg = { url = "git+https://github.com/jjba23/ggg?ref=refs/tags/v2.1.5"; flake = false; };
-    hasp = { url = "git+https://github.com/jjba23/hasp?ref=refs/tags/v0.1.1"; flake = false; };
+    gagn = { url = "git+https://github.com/jjba23/gagn?ref=refs/tags/v0.5.0"; flake = false; };
+    ggg = { url = "git+https://github.com/jjba23/ggg?ref=refs/tags/v2.1.6"; flake = false; };
+    gna = { url = "git+https://github.com/jjba23/gna?ref=refs/tags/v0.3.0"; flake = false; };
     heks-toon = { url = "git+https://codeberg.org/jjba23/heks-toon?ref=refs/tags/v0.3.9"; flake = false; };
-    hygguile = { url = "git+https://github.com/jjba23/hygguile?ref=refs/tags/v2.8.11"; flake = false; };
-    iter-vitae = { url = "git+https://github.com/jjba23/iter-vitae?ref=refs/tags/v1.5.7"; flake = false; };
-    kracht = { url = "git+https://github.com/jjba23/kracht?ref=refs/tags/v0.4.0"; flake = false; };
-    lambdock = { url = "git+https://github.com/jjba23/lambdock?ref=refs/tags/v2.3.2"; flake = false; };
-    lenkesamler = { url = "git+https://github.com/jjba23/lenkesamler?ref=refs/tags/v0.1.0"; flake = false; };
-    maak = { url = "git+https://github.com/jjba23/maak?ref=refs/tags/v1.6.0"; flake = false; };
-    mural = { url = "git+https://github.com/jjba23/mural?ref=refs/tags/v0.1.0"; flake = false; };
-    mutastructura = { url = "git+https://github.com/jjba23/mutastructura?ref=refs/tags/v0.9.16"; flake = false; };
-    olive-css = { url = "git+https://github.com/jjba23/olive-css?ref=refs/tags/v2.0.5"; flake = false; };
-    orgwebalchemy = { url = "git+https://github.com/jjba23/orgwebalchemy?ref=refs/tags/v1.3.5"; flake = false; };
+    hittir = { url = "git+https://github.com/jjba23/hittir?ref=refs/tags/v0.6.0"; flake = false; };
+    hygguile = { url = "git+https://github.com/jjba23/hygguile?ref=refs/tags/v2.8.13"; flake = false; };
+    iter-vitae = { url = "git+https://github.com/jjba23/iter-vitae?ref=refs/tags/v1.5.9"; flake = false; };
+    kracht = { url = "git+https://github.com/jjba23/kracht?ref=refs/tags/v0.4.2"; flake = false; };
+    kveld = { url = "git+https://github.com/jjba23/kveld?ref=refs/tags/v0.3.0"; flake = false; };
+    lambdock = { url = "git+https://github.com/jjba23/lambdock?ref=refs/tags/v2.3.3"; flake = false; };
+    lenkesamler = { url = "git+https://github.com/jjba23/lenkesamler?ref=refs/tags/v0.1.2"; flake = false; };
+    loka = { url = "git+https://github.com/jjba23/loka?ref=refs/tags/v0.4.0"; flake = false; };
+    maak = { url = "git+https://github.com/jjba23/maak?ref=refs/tags/v1.6.1"; flake = false; };
+    mutastructura = { url = "git+https://github.com/jjba23/mutastructura?ref=refs/tags/v0.9.18"; flake = false; };
+    olive-css = { url = "git+https://github.com/jjba23/olive-css?ref=refs/tags/v2.0.7"; flake = false; };
+    orgwebalchemy = { url = "git+https://github.com/jjba23/orgwebalchemy?ref=refs/tags/v1.3.7"; flake = false; };
     scriba = { url = "git+https://github.com/jjba23/scriba?ref=refs/tags/v1.1.2"; flake = false; };
-    sift = { url = "git+https://github.com/jjba23/sift?ref=refs/tags/v1.39.6"; flake = false; };
-    skapa = { url = "git+https://github.com/jjba23/skapa?ref=refs/tags/v0.0.21"; flake = false; };
-    veritas = { url = "git+https://github.com/jjba23/veritas?ref=refs/tags/v1.6.0"; flake = false; };
-    whelk = { url = "git+https://github.com/jjba23/whelk?ref=refs/tags/v0.57.0"; flake = false; };
-    sill = { url = "git+https://github.com/jjba23/sill?ref=refs/tags/v0.3.0"; flake = false; };
-    flit = { url = "git+https://github.com/jjba23/flit?ref=refs/tags/v0.2.0"; flake = false; };
+    sift = { url = "git+https://github.com/jjba23/sift?ref=refs/tags/v1.40.2"; flake = false; };
+    skapa = { url = "git+https://github.com/jjba23/skapa?ref=refs/tags/v0.0.22"; flake = false; };
+    skyla = { url = "git+https://github.com/jjba23/skyla?ref=refs/tags/v0.3.0"; flake = false; };
+    veritas = { url = "git+https://github.com/jjba23/veritas?ref=refs/tags/v1.6.1"; flake = false; };
   };
 
   outputs = { self, nixpkgs, guile-deps, emacs, ... }@inputs:
@@ -80,10 +89,10 @@
       # adding a second package under a different name.
       sources = {
         araneola = { repo = "araneola"; expr = "default.nix"; };
-        bibelot = { repo = "bibelot"; expr = "default.nix"; };
-        chime = { repo = "chime"; expr = "default.nix"; };
-        dusk = { repo = "dusk"; expr = "default.nix"; };
+        balkr = { repo = "balkr"; expr = "default.nix"; };
+        gagn = { repo = "gagn"; expr = "default.nix"; };
         ggg = { repo = "ggg"; expr = "default.nix"; };
+        gna = { repo = "gna"; expr = "default.nix"; };
         guile-bewaking = { repo = "bewaking"; expr = "default.nix"; };
         guile-dokgen = { repo = "dokgen"; expr = "default.nix"; };
         guile-hygguile = { repo = "hygguile"; expr = "default.nix"; };
@@ -92,19 +101,18 @@
         guile-orgwebalchemy = { repo = "orgwebalchemy"; expr = "default.nix"; };
         guile-scriba = { repo = "scriba"; expr = "default.nix"; };
         guile-veritas = { repo = "veritas"; expr = "default.nix"; };
-        hasp = { repo = "hasp"; expr = "default.nix"; };
         heks-toon = { repo = "heks-toon"; expr = "package.nix"; };
+        hittir = { repo = "hittir"; expr = "default.nix"; };
         iter-vitae = { repo = "iter-vitae"; expr = "default.nix"; };
+        kveld = { repo = "kveld"; expr = "default.nix"; };
         lambdock = { repo = "lambdock"; expr = "package.nix"; };
         lenkesamler = { repo = "lenkesamler"; expr = "default.nix"; };
+        loka = { repo = "loka"; expr = "default.nix"; };
         maak = { repo = "maak"; expr = "default.nix"; };
-        mural = { repo = "mural"; expr = "default.nix"; };
         mutastructura = { repo = "mutastructura"; expr = "default.nix"; };
         sift = { repo = "sift"; expr = "default.nix"; };
         skapa = { repo = "skapa"; expr = "default.nix"; };
-        whelk = { repo = "whelk"; expr = "default.nix"; args = { hasp = "hasp"; }; };
-        sill = { repo = "sill"; expr = "default.nix"; };
-        flit = { repo = "flit"; expr = "default.nix"; };
+        skyla = { repo = "skyla"; expr = "default.nix"; };
       };
 
       # The names the other two flakes own, so that this one can list their
@@ -130,22 +138,57 @@
       # set to find out which ones have a `meta.mainProgram'.
       programNames = [
         "araneola"
-        "chime"
-        "dusk"
-        "guile-dokgen"
+        "balkr"
+        "gagn"
         "ggg"
-        "hasp"
+        "gna"
+        "guile-dokgen"
         "heks-toon"
+        "hittir"
         "iter-vitae"
+        "kveld"
         "lambdock"
         "lenkesamler"
+        "loka"
         "maak"
-        "mural"
         "mutastructura"
         "sift"
         "skapa"
-        "whelk"
+        "skyla"
       ];
+
+      # nixpkgs hands cargo `--target <triple>', so a Rust build writes its
+      # binaries to `target/<triple>/release'.  A project that ships its Scheme
+      # tree next to the binary spells the install step out and reads
+      # `target/release' there, which is where cargo wrote when no target was
+      # named; six of the programs here do exactly that (kveld, balkr, skyla,
+      # gagn, gna and hittir), while whelk and the projects that only add a
+      # `postInstall' were fine either way.  Rather than restate anyone's install
+      # step, make the path they read lead to what cargo wrote: anything under the
+      # named target that `target/release' does not have is linked in, by the
+      # `preInstall' hook they all call, and only for a derivation whose
+      # installPhase reads that path -- a rule about the path, not a list of names
+      # to keep in step, and one that does nothing wherever cargo wrote there.
+      cargoTargetAlias = final: drv:
+        let
+          install = drv.installPhase or "";
+          target = final.stdenv.hostPlatform.rust.cargoShortTarget;
+        in
+        if lib.hasInfix "target/release" install
+        then drv.overrideAttrs (old: {
+          preInstall = ''
+            ${old.preInstall or ""}
+            if [ -d "target/${target}/release" ]; then
+              mkdir -p target/release
+              for artifact in "target/${target}/release"/*; do
+                if [ -e "$artifact" ] && [ ! -e "target/release/$(basename "$artifact")" ]; then
+                  ln -s "../${target}/release/$(basename "$artifact")" target/release/
+                fi
+              done
+            fi
+          '';
+        })
+        else drv;
 
       # A project's own expression, called against whatever nixpkgs is asking
       # for the package, which is what lets the overlay replace a nixpkgs copy
@@ -155,7 +198,8 @@
           source = sources.${name};
           args = lib.mapAttrs (_: dependency: final.${dependency}) (source.args or { });
         in
-        final.callPackage "${inputs.${source.repo}}/${source.expr}" args;
+        cargoTargetAlias final
+          (final.callPackage "${inputs.${source.repo}}/${source.expr}" args);
 
       # Everything this flake adds to nixpkgs: the dependencies, through the
       # guile-deps flake's overlay so their expression has exactly one home, and
@@ -187,7 +231,7 @@
         in { jointhefreeworld = packageSet pkgs; };
 
       # One overlay per package, so that `nixpkgs.overlays = [ ...overlays.maak ]'
-      # puts exactly one name into `pkgs' rather than all twenty-one.  The
+      # puts exactly one name into `pkgs' rather than all thirty.  The
       # dependencies are the guile-deps flake's own per-package overlays,
       # re-exported so that there is one way to ask for one of them.
       perPackageOverlays =
@@ -199,7 +243,7 @@
         // (builtins.removeAttrs guile-deps.overlays [ "default" ]);
 
       # Values here are lazy on purpose: asking for one package must not
-      # evaluate the other twenty-one, so a project that breaks its own
+      # evaluate the other twenty-nine, so a project that breaks its own
       # expression takes down itself and nothing else.  `checks' below is where
       # the set is forced, because that is a check's job.
       packagesFor = system:
@@ -214,9 +258,10 @@
         let
           pkgs = nixpkgs.legacyPackages.${system}.extend overlay;
           # Here, and only here, every package is forced: `availableOn' reads
-          # each derivation's own meta.platforms, which is how a linux-only
-          # package (lambdock wants wayland and gtk4) is left out on darwin
-          # without a list of names to maintain.
+          # each derivation's own meta.platforms, which is how the linux-only
+          # ones (every Wayland program here -- lambdock, kveld, balkr, skyla,
+          # gagn, gna, hittir and loka, all of which want gtk4) are left out on
+          # darwin without a list of names to maintain.
           available = lib.filterAttrs
             (_: drv: lib.meta.availableOn pkgs.stdenv.hostPlatform drv)
             self.packages.${system};
@@ -229,14 +274,17 @@
         lib.mapAttrs'
           (name: drv: lib.nameValuePair name {
             type = "app";
-            program = "${drv}/bin/${drv.meta.mainProgram}";
+            # `meta.mainProgram or name': a project that installs itself under
+            # its own name need not say so twice -- kveld, balkr, skyla and gagn
+            # leave it out -- while one whose binary differs still names it
+            # (guile-dokgen installs `dokgen'), so `programNames' above is the
+            # only list that has to be kept in step with the set.
+            program = "${drv}/bin/${drv.meta.mainProgram or name}";
             # Nix shows this in `nix run --help' and warns during `nix flake
             # check' when it is missing.
             meta = { description = drv.meta.description or name; };
           })
-          (lib.filterAttrs
-            (_: drv: drv.meta ? mainProgram)
-            (lib.genAttrs programNames (name: pkgs.${name})));
+          (lib.genAttrs programNames (name: pkgs.${name}));
     in
     {
       overlays = perPackageOverlays // {

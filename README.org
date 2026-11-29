@@ -7,8 +7,8 @@
 #+options: toc:1 num:nil html-style:nil
 #+HTML_HEAD: <link rel="stylesheet" type="text/css" href="https://jointhefreeworld.org/static/css/jointhefreeworld.css" />
 
-[[https://jointhefreeworld.org/ggg/dist/nix-flake.svg]] [[https://jointhefreeworld.org/ggg/dist/scheme-guile.svg]] [[https://jointhefreeworld.org/ggg/dist/gnu-emacs.svg]]
-[[https://jointhefreeworld.org/ggg/dist/license-mit.svg]] [[https://jointhefreeworld.org/ggg/dist/jointhefreeworld-org.svg]] [[https://img.shields.io/badge/packages-35-informational.svg]] [[https://github.com/jjba23/nix-jointhefreeworld/actions/workflows/ci.yml/badge.svg?branch=trunk]]
+[[./badges/nix-flake.svg]] [[https://github.com/jjba23/nix-jointhefreeworld/actions/workflows/ci.yml/badge.svg?branch=trunk]] [[./badges/scheme-guile.svg]] [[./badges/gnu-emacs.svg]] [[./badges/license-mit.svg]] [[./badges/jointhefreeworld-org.svg]]
+[[./badges/packages-35.svg]]
 
 #+attr_html: :width 160 :alt nix-jointhefreeworld logo
 [[file:logo.svg]]

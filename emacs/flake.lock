@@ -36,11 +36,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1792773339,
-        "narHash": "sha256-rZLrzrC6i+jnTAlvPZHogKDulY7WWDEv9hJeHieO7Zw=",
+        "lastModified": 1795761588,
+        "narHash": "sha256-lyvlcjA/bJySrgwKiEoIYFNkDJM6aOck6/9gGRm9He4=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "3ec636362e1816bc2f0888fa0fa2c69f1bc9e504",
+        "rev": "78cc855faf4382e44b781c23bf9f456b924ef0e2",
         "type": "github"
       },
       "original": {
@@ -97,11 +97,11 @@
     "welkomscherm-el": {
       "flake": false,
       "locked": {
-        "lastModified": 1794611275,
-        "narHash": "sha256-fkt/hvNN2u6uIAZXmQlh7qmmhw6Yc3RMzL9qabmYggE=",
+        "lastModified": 1795970179,
+        "narHash": "sha256-bdEcuAYNhO7cqBcF9WCjeIMJUykhd2FYz0DoPmxIFRk=",
         "ref": "refs/heads/trunk",
-        "rev": "335380b849baf9c4b528bcbc8ce544eab79382e9",
-        "revCount": 110,
+        "rev": "67ff58413a3e59dad4b2c467231d8497e8ae1d6b",
+        "revCount": 112,
         "type": "git",
         "url": "https://github.com/jjba23/welkomscherm.el"
       },

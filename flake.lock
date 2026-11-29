@@ -20,16 +20,16 @@
     "balkr": {
       "flake": false,
       "locked": {
-        "lastModified": 1795952802,
-        "narHash": "sha256-j07mxf3mbyj0hpYYP2fuNWLkWlFJgt3KSx75uTp5CfE=",
-        "ref": "refs/tags/v0.8.0",
-        "rev": "d8ec660453d37b078a1cf44f6b777e081b138a6f",
-        "revCount": 14,
+        "lastModified": 1795966155,
+        "narHash": "sha256-bO7mW5jmYpCaCRXN552LO3NDzv9c7wUTLVhxhY1+nus=",
+        "ref": "refs/tags/v0.8.3",
+        "rev": "0e4d37d80eacab8897e3445ce99749d78b77fc48",
+        "revCount": 27,
         "type": "git",
         "url": "https://github.com/jjba23/balkr"
       },
       "original": {
-        "ref": "refs/tags/v0.8.0",
+        "ref": "refs/tags/v0.8.3",
         "type": "git",
         "url": "https://github.com/jjba23/balkr"
       }
@@ -54,16 +54,16 @@
     "dokgen": {
       "flake": false,
       "locked": {
-        "lastModified": 1795697735,
-        "narHash": "sha256-FVx1Gsz7rqtlpnzwO9Hrrxa8OIOZv15M6wPp9zBZti8=",
-        "ref": "refs/tags/v0.12.0",
-        "rev": "8dd01a4960550d2e5ef712240df7f8e1ee337b24",
-        "revCount": 119,
+        "lastModified": 1795970707,
+        "narHash": "sha256-mrM+bCNpCGQcF+kVPzpPSxG9gme07S0xb5vtl+YJcDs=",
+        "ref": "refs/tags/v0.23.2",
+        "rev": "0a06292fdd64d17c15cf119d4996e18ed64b9191",
+        "revCount": 135,
         "type": "git",
         "url": "https://github.com/jjba23/guile-dokgen"
       },
       "original": {
-        "ref": "refs/tags/v0.12.0",
+        "ref": "refs/tags/v0.23.2",
         "type": "git",
         "url": "https://github.com/jjba23/guile-dokgen"
       }
@@ -92,16 +92,16 @@
     "gagn": {
       "flake": false,
       "locked": {
-        "lastModified": 1795950415,
-        "narHash": "sha256-7zXZpGoSAUARbaKH4DKKJF46q0N83uCRTeTcGaypB+Y=",
-        "ref": "refs/tags/v0.5.0",
-        "rev": "edbeedca9331245ce11cd05ec28c65f5352b97c1",
-        "revCount": 8,
+        "lastModified": 1795966189,
+        "narHash": "sha256-45O8rYPxjopS1aERMy1Y98t8WsTKe9vxJpEYGqkqAeM=",
+        "ref": "refs/tags/v0.5.3",
+        "rev": "112208ce5adbe95de74cd3715ad643e3649d8b57",
+        "revCount": 21,
         "type": "git",
         "url": "https://github.com/jjba23/gagn"
       },
       "original": {
-        "ref": "refs/tags/v0.5.0",
+        "ref": "refs/tags/v0.5.3",
         "type": "git",
         "url": "https://github.com/jjba23/gagn"
       }
@@ -109,16 +109,16 @@
     "ggg": {
       "flake": false,
       "locked": {
-        "lastModified": 1795700938,
-        "narHash": "sha256-22wjysANWyQX5JuJ7BwQGneZeT1yrl7Xed3B/R/WKCY=",
-        "ref": "refs/tags/v2.1.6",
-        "rev": "3a035781950f892660e5c44fb2fe21734bee4d11",
-        "revCount": 269,
+        "lastModified": 1795970664,
+        "narHash": "sha256-TJ1aN4CbUm/0R0eRSLnllzFnwFB3ch98Gep+Q2Bzr0U=",
+        "ref": "refs/tags/v2.3.1",
+        "rev": "663611be18f857bf4021ff6d45f40395960c33c9",
+        "revCount": 272,
         "type": "git",
         "url": "https://github.com/jjba23/ggg"
       },
       "original": {
-        "ref": "refs/tags/v2.1.6",
+        "ref": "refs/tags/v2.3.1",
         "type": "git",
         "url": "https://github.com/jjba23/ggg"
       }
@@ -126,16 +126,16 @@
     "gna": {
       "flake": false,
       "locked": {
-        "lastModified": 1795950617,
-        "narHash": "sha256-Dwbnk5ZiUwkRDRjxqWz1H89eSpe+XYi9drpLIYkj4zo=",
-        "ref": "refs/tags/v0.3.0",
-        "rev": "80b460033d8050e2f57774ec38fb8c47e49d72ad",
-        "revCount": 4,
+        "lastModified": 1795966228,
+        "narHash": "sha256-A2RDjh2q+2kxnmp0tJORnp4WNRfkuji3ztFciz5mcKg=",
+        "ref": "refs/tags/v0.3.3",
+        "rev": "5008cc8e3a29a8439395a0f1631fdaaf64d17e0f",
+        "revCount": 16,
         "type": "git",
         "url": "https://github.com/jjba23/gna"
       },
       "original": {
-        "ref": "refs/tags/v0.3.0",
+        "ref": "refs/tags/v0.3.3",
         "type": "git",
         "url": "https://github.com/jjba23/gna"
       }
@@ -266,16 +266,16 @@
     "hittir": {
       "flake": false,
       "locked": {
-        "lastModified": 1795951297,
-        "narHash": "sha256-yLFERPlXZ0IFSHFTCiApzkIhQh/kiylNQP4a2dm51HQ=",
-        "ref": "refs/tags/v0.6.0",
-        "rev": "4c97296e09e41a5c88aea4ece403f65ec6f6ed09",
-        "revCount": 5,
+        "lastModified": 1795966248,
+        "narHash": "sha256-tNKbees6uTBiuAD8R+WUzcCyVCVHYUZzqbpTEN8bBUA=",
+        "ref": "refs/tags/v0.6.3",
+        "rev": "1fae820c152fcd2eef1ff2c5f16b5bf624f2f62d",
+        "revCount": 19,
         "type": "git",
         "url": "https://github.com/jjba23/hittir"
       },
       "original": {
-        "ref": "refs/tags/v0.6.0",
+        "ref": "refs/tags/v0.6.3",
         "type": "git",
         "url": "https://github.com/jjba23/hittir"
       }
@@ -334,16 +334,16 @@
     "kveld": {
       "flake": false,
       "locked": {
-        "lastModified": 1795951473,
-        "narHash": "sha256-lOqq2fTnR98tov9sYjzaLdLuFgr7voQ3uqOQIf63Y/Q=",
-        "ref": "refs/tags/v0.3.0",
-        "rev": "3eab09c61c0906af9009593bd615a4c19128d5c3",
-        "revCount": 3,
+        "lastModified": 1795966274,
+        "narHash": "sha256-0+YcBc8OEJXzrJXRAGXTh0k+yrTyaMiv86KFsk9iDBM=",
+        "ref": "refs/tags/v0.3.3",
+        "rev": "e61c3c28a617d7bb9f5e354af6375fe501da8b5e",
+        "revCount": 14,
         "type": "git",
         "url": "https://github.com/jjba23/kveld"
       },
       "original": {
-        "ref": "refs/tags/v0.3.0",
+        "ref": "refs/tags/v0.3.3",
         "type": "git",
         "url": "https://github.com/jjba23/kveld"
       }
@@ -351,16 +351,16 @@
     "lambdock": {
       "flake": false,
       "locked": {
-        "lastModified": 1795701309,
-        "narHash": "sha256-GDCAP9kVwQH5mksRzfmEj3lpD7/CIMlDjqkQB0b3xZE=",
-        "ref": "refs/tags/v2.3.3",
-        "rev": "bc3f4a89313956e7f1912132cd5fece1b25d32fd",
-        "revCount": 690,
+        "lastModified": 1795972778,
+        "narHash": "sha256-8xnns0gYNhB5l7BsrmisP2bQzzITGQ9UYiVE40++huw=",
+        "ref": "refs/tags/v2.3.4",
+        "rev": "080b5494e9cc03d00d4382aca162bee22333653d",
+        "revCount": 694,
         "type": "git",
         "url": "https://github.com/jjba23/lambdock"
       },
       "original": {
-        "ref": "refs/tags/v2.3.3",
+        "ref": "refs/tags/v2.3.4",
         "type": "git",
         "url": "https://github.com/jjba23/lambdock"
       }
@@ -385,16 +385,16 @@
     "loka": {
       "flake": false,
       "locked": {
-        "lastModified": 1795951488,
-        "narHash": "sha256-0HJZgcPRaFDIpPzhpxhE5g2oS/nE2GAAwCvIHPVp+jk=",
-        "ref": "refs/tags/v0.4.0",
-        "rev": "663f6afb5e32eed4f88887d2e3d6f1e2d1b605c0",
-        "revCount": 11,
+        "lastModified": 1795967097,
+        "narHash": "sha256-IoJC5ihrZIlLZB8+B4+m3Rtb2phBTyjqFfsNT6V/aHA=",
+        "ref": "refs/tags/v0.5.2",
+        "rev": "b3baadb7b30d69fc6d5b456afc504236792b5453",
+        "revCount": 21,
         "type": "git",
         "url": "https://github.com/jjba23/loka"
       },
       "original": {
-        "ref": "refs/tags/v0.4.0",
+        "ref": "refs/tags/v0.5.2",
         "type": "git",
         "url": "https://github.com/jjba23/loka"
       }
@@ -469,11 +469,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1795234589,
-        "narHash": "sha256-f/VVvxf5RsQgWVhUtefoca5ktVg0DA2bnkMOcmSnozo=",
+        "lastModified": 1795761588,
+        "narHash": "sha256-lyvlcjA/bJySrgwKiEoIYFNkDJM6aOck6/9gGRm9He4=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
+        "rev": "78cc855faf4382e44b781c23bf9f456b924ef0e2",
         "type": "github"
       },
       "original": {
@@ -486,16 +486,16 @@
     "olive-css": {
       "flake": false,
       "locked": {
-        "lastModified": 1795702458,
-        "narHash": "sha256-5UTX4V+H632BoptDU6aevupZwGp3Jvh/DB2wba2QFVM=",
-        "ref": "refs/tags/v2.0.7",
-        "rev": "88cf0a2e4645dbeb0dc8843d875b77d589e85ea7",
-        "revCount": 151,
+        "lastModified": 1795970333,
+        "narHash": "sha256-foFS8ukLTVK2iDYyHxI6GgjGaz+b9RhVJ7k54AGlxck=",
+        "ref": "refs/tags/v2.0.8",
+        "rev": "98fa4d12455918786f8d73cad714e32c3eb8d220",
+        "revCount": 155,
         "type": "git",
         "url": "https://github.com/jjba23/olive-css"
       },
       "original": {
-        "ref": "refs/tags/v2.0.7",
+        "ref": "refs/tags/v2.0.8",
         "type": "git",
         "url": "https://github.com/jjba23/olive-css"
       }
@@ -569,16 +569,16 @@
     "sift": {
       "flake": false,
       "locked": {
-        "lastModified": 1795702408,
-        "narHash": "sha256-AkctSMFyh00H7C1Jwi+E9bAOWmS4hlZurR5P2VJP6uE=",
-        "ref": "refs/tags/v1.40.2",
-        "rev": "3d4012916f4023176e55cc620d93c246d6322e48",
-        "revCount": 221,
+        "lastModified": 1795971418,
+        "narHash": "sha256-LWSScEMr0VpkxqAGbjjIOenNbXyjhfxHrW6b6niagfo=",
+        "ref": "refs/tags/v1.40.3",
+        "rev": "f4b7ee78e18f874e0ac2cb41f7e8520cbb996614",
+        "revCount": 224,
         "type": "git",
         "url": "https://github.com/jjba23/sift"
       },
       "original": {
-        "ref": "refs/tags/v1.40.2",
+        "ref": "refs/tags/v1.40.3",
         "type": "git",
         "url": "https://github.com/jjba23/sift"
       }
@@ -603,16 +603,16 @@
     "skyla": {
       "flake": false,
       "locked": {
-        "lastModified": 1795953089,
-        "narHash": "sha256-mMBREhC2y/aDdbJsJc/SyZ6LX2FLEf8oco3jiygO0TI=",
-        "ref": "refs/tags/v0.3.0",
-        "rev": "815df7daca58f681a77e7f469695ebbf3d09e1c0",
-        "revCount": 3,
+        "lastModified": 1795971048,
+        "narHash": "sha256-bbW8W8/7Gbd6NhRBJKlDrp8A5Wc8tpAzGwQ/ajrPHl4=",
+        "ref": "refs/tags/v0.4.0",
+        "rev": "250b589285a3698db8a94a19c91a85858ec5293b",
+        "revCount": 21,
         "type": "git",
         "url": "https://github.com/jjba23/skyla"
       },
       "original": {
-        "ref": "refs/tags/v0.3.0",
+        "ref": "refs/tags/v0.4.0",
         "type": "git",
         "url": "https://github.com/jjba23/skyla"
       }
@@ -671,11 +671,11 @@
     "welkomscherm-el": {
       "flake": false,
       "locked": {
-        "lastModified": 1794611275,
-        "narHash": "sha256-fkt/hvNN2u6uIAZXmQlh7qmmhw6Yc3RMzL9qabmYggE=",
+        "lastModified": 1795970179,
+        "narHash": "sha256-bdEcuAYNhO7cqBcF9WCjeIMJUykhd2FYz0DoPmxIFRk=",
         "ref": "refs/heads/trunk",
-        "rev": "335380b849baf9c4b528bcbc8ce544eab79382e9",
-        "revCount": 110,
+        "rev": "67ff58413a3e59dad4b2c467231d8497e8ae1d6b",
+        "revCount": 112,
         "type": "git",
         "url": "https://github.com/jjba23/welkomscherm.el"
       },

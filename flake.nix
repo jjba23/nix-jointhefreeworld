@@ -43,29 +43,29 @@
     # kveld, sill is balkr, flit is hittir, mural is skyla, bibelot is gagn,
     # chime is gna and hasp is loka.
     araneola = { url = "git+https://github.com/jjba23/araneola?ref=refs/tags/v0.2.12"; flake = false; };
-    balkr = { url = "git+https://github.com/jjba23/balkr?ref=refs/tags/v0.8.0"; flake = false; };
+    balkr = { url = "git+https://github.com/jjba23/balkr?ref=refs/tags/v0.8.3"; flake = false; };
     bewaking = { url = "git+https://github.com/jjba23/bewaking?ref=refs/tags/v0.5.14"; flake = false; };
-    dokgen = { url = "git+https://github.com/jjba23/guile-dokgen?ref=refs/tags/v0.12.0"; flake = false; };
-    gagn = { url = "git+https://github.com/jjba23/gagn?ref=refs/tags/v0.5.0"; flake = false; };
-    ggg = { url = "git+https://github.com/jjba23/ggg?ref=refs/tags/v2.1.6"; flake = false; };
-    gna = { url = "git+https://github.com/jjba23/gna?ref=refs/tags/v0.3.0"; flake = false; };
+    dokgen = { url = "git+https://github.com/jjba23/guile-dokgen?ref=refs/tags/v0.23.2"; flake = false; };
+    gagn = { url = "git+https://github.com/jjba23/gagn?ref=refs/tags/v0.5.3"; flake = false; };
+    ggg = { url = "git+https://github.com/jjba23/ggg?ref=refs/tags/v2.3.1"; flake = false; };
+    gna = { url = "git+https://github.com/jjba23/gna?ref=refs/tags/v0.3.3"; flake = false; };
     heks-toon = { url = "git+https://codeberg.org/jjba23/heks-toon?ref=refs/tags/v0.3.9"; flake = false; };
-    hittir = { url = "git+https://github.com/jjba23/hittir?ref=refs/tags/v0.6.0"; flake = false; };
+    hittir = { url = "git+https://github.com/jjba23/hittir?ref=refs/tags/v0.6.3"; flake = false; };
     hygguile = { url = "git+https://github.com/jjba23/hygguile?ref=refs/tags/v2.8.13"; flake = false; };
     iter-vitae = { url = "git+https://github.com/jjba23/iter-vitae?ref=refs/tags/v1.5.9"; flake = false; };
     kracht = { url = "git+https://github.com/jjba23/kracht?ref=refs/tags/v0.4.2"; flake = false; };
-    kveld = { url = "git+https://github.com/jjba23/kveld?ref=refs/tags/v0.3.0"; flake = false; };
-    lambdock = { url = "git+https://github.com/jjba23/lambdock?ref=refs/tags/v2.3.3"; flake = false; };
+    kveld = { url = "git+https://github.com/jjba23/kveld?ref=refs/tags/v0.3.3"; flake = false; };
+    lambdock = { url = "git+https://github.com/jjba23/lambdock?ref=refs/tags/v2.3.4"; flake = false; };
     lenkesamler = { url = "git+https://github.com/jjba23/lenkesamler?ref=refs/tags/v0.1.2"; flake = false; };
-    loka = { url = "git+https://github.com/jjba23/loka?ref=refs/tags/v0.4.0"; flake = false; };
+    loka = { url = "git+https://github.com/jjba23/loka?ref=refs/tags/v0.5.2"; flake = false; };
     maak = { url = "git+https://github.com/jjba23/maak?ref=refs/tags/v1.6.1"; flake = false; };
     mutastructura = { url = "git+https://github.com/jjba23/mutastructura?ref=refs/tags/v0.9.18"; flake = false; };
-    olive-css = { url = "git+https://github.com/jjba23/olive-css?ref=refs/tags/v2.0.7"; flake = false; };
+    olive-css = { url = "git+https://github.com/jjba23/olive-css?ref=refs/tags/v2.0.8"; flake = false; };
     orgwebalchemy = { url = "git+https://github.com/jjba23/orgwebalchemy?ref=refs/tags/v1.3.7"; flake = false; };
     scriba = { url = "git+https://github.com/jjba23/scriba?ref=refs/tags/v1.1.2"; flake = false; };
-    sift = { url = "git+https://github.com/jjba23/sift?ref=refs/tags/v1.40.2"; flake = false; };
+    sift = { url = "git+https://github.com/jjba23/sift?ref=refs/tags/v1.40.3"; flake = false; };
     skapa = { url = "git+https://github.com/jjba23/skapa?ref=refs/tags/v0.0.22"; flake = false; };
-    skyla = { url = "git+https://github.com/jjba23/skyla?ref=refs/tags/v0.3.0"; flake = false; };
+    skyla = { url = "git+https://github.com/jjba23/skyla?ref=refs/tags/v0.4.0"; flake = false; };
     veritas = { url = "git+https://github.com/jjba23/veritas?ref=refs/tags/v1.6.1"; flake = false; };
   };
 

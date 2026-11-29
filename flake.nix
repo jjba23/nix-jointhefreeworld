@@ -43,7 +43,7 @@
     # kveld, sill is balkr, flit is hittir, mural is skyla, bibelot is gagn,
     # chime is gna and hasp is loka.
     araneola = { url = "git+https://github.com/jjba23/araneola?ref=refs/tags/v0.2.12"; flake = false; };
-    balkr = { url = "git+https://github.com/jjba23/balkr?ref=refs/tags/v0.8.3"; flake = false; };
+    balkr = { url = "git+https://github.com/jjba23/balkr?ref=refs/tags/v0.8.4"; flake = false; };
     bewaking = { url = "git+https://github.com/jjba23/bewaking?ref=refs/tags/v0.5.14"; flake = false; };
     dokgen = { url = "git+https://github.com/jjba23/guile-dokgen?ref=refs/tags/v0.23.2"; flake = false; };
     gagn = { url = "git+https://github.com/jjba23/gagn?ref=refs/tags/v0.5.3"; flake = false; };

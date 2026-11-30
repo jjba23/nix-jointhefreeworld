@@ -50,7 +50,7 @@
     ggg = { url = "git+https://github.com/jjba23/ggg?ref=refs/tags/v2.3.1"; flake = false; };
     gna = { url = "git+https://github.com/jjba23/gna?ref=refs/tags/v0.3.3"; flake = false; };
     heks-toon = { url = "git+https://codeberg.org/jjba23/heks-toon?ref=refs/tags/v0.3.9"; flake = false; };
-    hittir = { url = "git+https://github.com/jjba23/hittir?ref=refs/tags/v0.6.3"; flake = false; };
+    hittir = { url = "git+https://github.com/jjba23/hittir?ref=refs/tags/v0.8.0"; flake = false; };
     hygguile = { url = "git+https://github.com/jjba23/hygguile?ref=refs/tags/v2.8.13"; flake = false; };
     iter-vitae = { url = "git+https://github.com/jjba23/iter-vitae?ref=refs/tags/v1.5.9"; flake = false; };
     kracht = { url = "git+https://github.com/jjba23/kracht?ref=refs/tags/v0.4.2"; flake = false; };
@@ -190,6 +190,18 @@
         })
         else drv;
 
+      # hittir 0.8.0's CLI test compares stderr byte-for-byte after loading a
+      # generated settings file.  A clean build tree has no Guile compile cache,
+      # so Guile's auto-compilation note is the only thing on that stream; turn
+      # it off for the test only, leaving the module to load interpreted.  This
+      # can go when hittir's own check phase accounts for a cold cache.
+      hittirCheck = drv: drv.overrideAttrs (old: {
+        preCheck = ''
+          ${old.preCheck or ""}
+          export GUILE_AUTO_COMPILE=0
+        '';
+      });
+
       # A project's own expression, called against whatever nixpkgs is asking
       # for the package, which is what lets the overlay replace a nixpkgs copy
       # instead of sitting beside it.
@@ -197,9 +209,10 @@
         let
           source = sources.${name};
           args = lib.mapAttrs (_: dependency: final.${dependency}) (source.args or { });
+          project = final.callPackage "${inputs.${source.repo}}/${source.expr}" args;
         in
         cargoTargetAlias final
-          (final.callPackage "${inputs.${source.repo}}/${source.expr}" args);
+          (if name == "hittir" then hittirCheck project else project);
 
       # Everything this flake adds to nixpkgs: the dependencies, through the
       # guile-deps flake's overlay so their expression has exactly one home, and

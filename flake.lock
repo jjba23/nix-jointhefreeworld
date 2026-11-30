@@ -266,16 +266,16 @@
     "hittir": {
       "flake": false,
       "locked": {
-        "lastModified": 1796030978,
-        "narHash": "sha256-lS2+yso1UVaAB4hpP9RqkReYSuMiZFkkDm011RCIdyI=",
-        "ref": "refs/tags/v0.8.0",
-        "rev": "bda60c2a25c81531db80ab74b01a6c13910f97a0",
-        "revCount": 28,
+        "lastModified": 1796032469,
+        "narHash": "sha256-T6ukCwCczDY7waAUWtp6ZBIDxj5jPb79v5lObWnLfdo=",
+        "ref": "refs/tags/v0.8.1",
+        "rev": "0105c786a91cd9ffefe5e05622790cca88fe0ee5",
+        "revCount": 30,
         "type": "git",
         "url": "https://github.com/jjba23/hittir"
       },
       "original": {
-        "ref": "refs/tags/v0.8.0",
+        "ref": "refs/tags/v0.8.1",
         "type": "git",
         "url": "https://github.com/jjba23/hittir"
       }

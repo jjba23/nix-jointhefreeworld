@@ -65,9 +65,10 @@
 ;; Empty today: the one entry here was `maak-el', held because the Codeberg
 ;; trunk's suite still expected the tasks from before `agents' was added.  The
 ;; project moved to GitHub and its v0.10.4 tag has that suite green, so the pin
-;; is a tag again and there is nothing left to hold -- emacs-veritas is pinned by
-;; commit for a different reason (its tags write a header its own default.nix
-;; does not read), which `check-updates' sees as a branch that has not moved.
+;; is a tag again and there is nothing left to hold.  `veritas-el' was pinned to
+;; a commit for a while for the same kind of reason -- its tags up to v0.2.4
+;; wrote a `;;; Version:' header its own default.nix does not read -- and its
+;; v0.2.7 writes the one it does, so that pin is a tag too.
 (define held-pins '())
 
 ;; Nix spells enabled features longer than a task should have to explain them;

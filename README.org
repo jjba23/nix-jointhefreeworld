@@ -224,10 +224,10 @@ as stale once the reason stops being true.  The list is empty today: the entry i
 carried was ~emacs-maak~, held because the suite on its Codeberg trunk still
 expected the tasks from before ~agents~ was added.  The project is released on
 GitHub now, at ~v0.10.4~, where that suite is green, so the pin is a tag again and
-there is nothing to hold.  ~emacs-veritas~, which this paragraph used to name
-beside it, is pinned to a commit rather than a tag for a different reason -- its
-~v0.2.0~ to ~v0.2.4~ tags write a ~Version:~ header their own ~default.nix~ does
-not read -- and ~check-updates~ sees that pin as a branch that has not moved.
+there is nothing to hold.  ~emacs-veritas~ was pinned to a commit for a while for
+the same kind of reason -- its ~v0.2.0~ to ~v0.2.4~ tags write a ~Version:~
+header their own ~default.nix~ does not read -- and its ~v0.2.7~ writes the
+header, so that pin is a tag too.
 
 It runs one ~git ls-remote~ per input, so it needs the network, and ~nix flake
 check~ is what builds the result.

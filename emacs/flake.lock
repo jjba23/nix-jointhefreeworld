@@ -3,16 +3,16 @@
     "maak-el": {
       "flake": false,
       "locked": {
-        "lastModified": 1794609603,
-        "narHash": "sha256-nfeEwaPEUGdE8qpUGEogTV3RN610ZnsFbSYL8Noiqqw=",
-        "ref": "refs/tags/v0.10.4",
-        "rev": "c328b7e4e0e5d1d22d24c4516a19086a2e4d780d",
-        "revCount": 36,
+        "lastModified": 1796047577,
+        "narHash": "sha256-IbfHJsvd4d/zquWIJ99lC2i+ypWrjEAJzSXxfCUk67c=",
+        "ref": "refs/tags/v0.10.7",
+        "rev": "c95cfb0ca06cc62ada1153445daa0626023f35fe",
+        "revCount": 45,
         "type": "git",
         "url": "https://github.com/jjba23/maak.el"
       },
       "original": {
-        "ref": "refs/tags/v0.10.4",
+        "ref": "refs/tags/v0.10.7",
         "type": "git",
         "url": "https://github.com/jjba23/maak.el"
       }
@@ -20,16 +20,16 @@
     "modusregel": {
       "flake": false,
       "locked": {
-        "lastModified": 1794609745,
-        "narHash": "sha256-trTcCJRUFCneLtJ6sSiAm5PFdDqZ3Rgrbau2P1uQW0w=",
-        "ref": "refs/tags/v0.9.4",
-        "rev": "940919727d15863ecf2ff0b97b6d2f712c6d0f1f",
-        "revCount": 105,
+        "lastModified": 1796046353,
+        "narHash": "sha256-WXrISI0uZo50G5arVF+UPc2jiHXiTmFay0xyDW9KPJI=",
+        "ref": "refs/tags/v0.11.2",
+        "rev": "19e02d894f574bd8f510fc95f163c76a69633311",
+        "revCount": 119,
         "type": "git",
         "url": "https://github.com/jjba23/modusregel"
       },
       "original": {
-        "ref": "refs/tags/v0.9.4",
+        "ref": "refs/tags/v0.11.2",
         "type": "git",
         "url": "https://github.com/jjba23/modusregel"
       }
@@ -63,16 +63,16 @@
     "tekengrootte-el": {
       "flake": false,
       "locked": {
-        "lastModified": 1794611164,
-        "narHash": "sha256-KxkOmDyX0wv8XlrkUbt7kYr7h1jWCgFics3sK68n7rI=",
-        "ref": "refs/tags/v0.4.5",
-        "rev": "4fd314dac9a8f62d2210bd2ac3f4f0cddc676f2f",
-        "revCount": 38,
+        "lastModified": 1796047106,
+        "narHash": "sha256-y/RZR0YePxVLM0wGYSoIQ20MAehwGBbdC79ARe8J3Ck=",
+        "ref": "refs/tags/v0.4.8",
+        "rev": "04b997302a4b7936a14a1130fa9c67d2a851d548",
+        "revCount": 46,
         "type": "git",
         "url": "https://github.com/jjba23/tekengrootte.el"
       },
       "original": {
-        "ref": "refs/tags/v0.4.5",
+        "ref": "refs/tags/v0.4.8",
         "type": "git",
         "url": "https://github.com/jjba23/tekengrootte.el"
       }
@@ -80,16 +80,16 @@
     "veritas-el": {
       "flake": false,
       "locked": {
-        "lastModified": 1794668651,
-        "narHash": "sha256-qKklnwviSGyAj+hEKop6zDuZ7IF6rGqXhw7K3p3LgL8=",
-        "ref": "refs/heads/trunk",
-        "rev": "1e181340706a54b3d4c5a898bed92e42bf11a29c",
-        "revCount": 22,
+        "lastModified": 1796040991,
+        "narHash": "sha256-KhU3zzlWoidWRypsXfs8NsIe78Z0eswA8BUoCBGksBg=",
+        "ref": "refs/tags/v0.2.7",
+        "rev": "8b43fec240eb8e51c23950d33f83fae00a02f81a",
+        "revCount": 28,
         "type": "git",
         "url": "https://github.com/jjba23/veritas.el"
       },
       "original": {
-        "rev": "1e181340706a54b3d4c5a898bed92e42bf11a29c",
+        "ref": "refs/tags/v0.2.7",
         "type": "git",
         "url": "https://github.com/jjba23/veritas.el"
       }
@@ -97,11 +97,11 @@
     "welkomscherm-el": {
       "flake": false,
       "locked": {
-        "lastModified": 1795970179,
-        "narHash": "sha256-bdEcuAYNhO7cqBcF9WCjeIMJUykhd2FYz0DoPmxIFRk=",
+        "lastModified": 1796047750,
+        "narHash": "sha256-w8x+WsR+56xflrVHT3FjqV2Q655e/z/5pvQ/rg6YGYE=",
         "ref": "refs/heads/trunk",
-        "rev": "67ff58413a3e59dad4b2c467231d8497e8ae1d6b",
-        "revCount": 112,
+        "rev": "637c2034a8421ab269b443ef336de45a67000331",
+        "revCount": 119,
         "type": "git",
         "url": "https://github.com/jjba23/welkomscherm.el"
       },

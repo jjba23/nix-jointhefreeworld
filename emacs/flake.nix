@@ -28,14 +28,13 @@
     # copy stops at v0.9.3 and its trunk still carries the stale test whose
     # failure held this pin back, so the pin is a tag rather than a branch and
     # nothing has to be held.
-    maak-el = { url = "git+https://github.com/jjba23/maak.el?ref=refs/tags/v0.10.4"; flake = false; };
-    # veritas.el is pinned to the commit that reads the `;; Version:' header
-    # default.nix expects and fixes the stderr and preflight failures.
-    # The v0.2.0-v0.2.4 tags still write `;;; Version:', so this pin stays on
-    # the fix commit until the next release tag.
-    veritas-el = { url = "git+https://github.com/jjba23/veritas.el?rev=1e181340706a54b3d4c5a898bed92e42bf11a29c"; flake = false; };
-    modusregel = { url = "git+https://github.com/jjba23/modusregel?ref=refs/tags/v0.9.4"; flake = false; };
-    tekengrootte-el = { url = "git+https://github.com/jjba23/tekengrootte.el?ref=refs/tags/v0.4.5"; flake = false; };
+    maak-el = { url = "git+https://github.com/jjba23/maak.el?ref=refs/tags/v0.10.7"; flake = false; };
+    # veritas.el is pinned to its release tag again: v0.2.7 writes the
+    # `;; Version:' header default.nix reads, which the v0.2.0-v0.2.4 tags did
+    # not, so the fix commit the pin used to name is released.
+    veritas-el = { url = "git+https://github.com/jjba23/veritas.el?ref=refs/tags/v0.2.7"; flake = false; };
+    modusregel = { url = "git+https://github.com/jjba23/modusregel?ref=refs/tags/v0.11.2"; flake = false; };
+    tekengrootte-el = { url = "git+https://github.com/jjba23/tekengrootte.el?ref=refs/tags/v0.4.8"; flake = false; };
     welkomscherm-el = { url = "git+https://github.com/jjba23/welkomscherm.el"; flake = false; };
   };
 

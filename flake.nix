@@ -43,7 +43,7 @@
     # kveld, sill is balkr, flit is hittir, mural is skyla, bibelot is gagn,
     # chime is gna and hasp is loka.
     araneola = { url = "git+https://github.com/jjba23/araneola?ref=refs/tags/v0.2.19"; flake = false; };
-    balkr = { url = "git+https://github.com/jjba23/balkr?ref=refs/tags/v0.12.1"; flake = false; };
+    balkr = { url = "git+https://github.com/jjba23/balkr?ref=refs/tags/v0.12.2"; flake = false; };
     bewaking = { url = "git+https://github.com/jjba23/bewaking?ref=refs/tags/v1.0.2"; flake = false; };
     dokgen = { url = "git+https://github.com/jjba23/guile-dokgen?ref=refs/tags/v0.25.0"; flake = false; };
     gagn = { url = "git+https://github.com/jjba23/gagn?ref=refs/tags/v0.7.2"; flake = false; };
@@ -60,7 +60,7 @@
     loka = { url = "git+https://github.com/jjba23/loka?ref=refs/tags/v0.7.1"; flake = false; };
     maak = { url = "git+https://github.com/jjba23/maak?ref=refs/tags/v1.6.6"; flake = false; };
     mutastructura = { url = "git+https://github.com/jjba23/mutastructura?ref=refs/tags/v0.9.25"; flake = false; };
-    olive-css = { url = "git+https://github.com/jjba23/olive-css?ref=refs/tags/v2.3.0"; flake = false; };
+    olive-css = { url = "git+https://github.com/jjba23/olive-css?ref=refs/tags/v2.3.1"; flake = false; };
     orgwebalchemy = { url = "git+https://github.com/jjba23/orgwebalchemy?ref=refs/tags/v1.3.14"; flake = false; };
     scriba = { url = "git+https://github.com/jjba23/scriba?ref=refs/tags/v1.1.9"; flake = false; };
     sift = { url = "git+https://github.com/jjba23/sift?ref=refs/tags/v1.42.4"; flake = false; };

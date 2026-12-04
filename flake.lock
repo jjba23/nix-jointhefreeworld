@@ -20,16 +20,16 @@
     "balkr": {
       "flake": false,
       "locked": {
-        "lastModified": 1796216333,
-        "narHash": "sha256-+UU4tnyY8awdhviyIePR3VlflzUryhqW0xoDNqHoZRM=",
-        "ref": "refs/tags/v0.12.1",
-        "rev": "263a2b78ef71dae11cc04abb2024b254b7f19a9e",
-        "revCount": 67,
+        "lastModified": 1796399324,
+        "narHash": "sha256-o7lN+KPwPKWaMGRjFE585pZP6IGa9hx7ZeXDgRu2+s4=",
+        "ref": "refs/tags/v0.12.2",
+        "rev": "ac84576f5dc1dafd1853d8331879de62144e8d0f",
+        "revCount": 70,
         "type": "git",
         "url": "https://github.com/jjba23/balkr"
       },
       "original": {
-        "ref": "refs/tags/v0.12.1",
+        "ref": "refs/tags/v0.12.2",
         "type": "git",
         "url": "https://github.com/jjba23/balkr"
       }
@@ -486,16 +486,16 @@
     "olive-css": {
       "flake": false,
       "locked": {
-        "lastModified": 1796286677,
-        "narHash": "sha256-GmhaVyHOw7EAGkQceO8rf7yTCtYSKufcc94K9yjIjBI=",
-        "ref": "refs/tags/v2.3.0",
-        "rev": "19a6371fc8436323aa4abf8ad15ceee6e485d2e3",
-        "revCount": 183,
+        "lastModified": 1796368149,
+        "narHash": "sha256-MsgchaZ3m7JEJxDdhP5CGsYBGRO9N92usd3eGURcS4s=",
+        "ref": "refs/tags/v2.3.1",
+        "rev": "29ab919ad2557a82103badb6da6ee8496565f78d",
+        "revCount": 188,
         "type": "git",
         "url": "https://github.com/jjba23/olive-css"
       },
       "original": {
-        "ref": "refs/tags/v2.3.0",
+        "ref": "refs/tags/v2.3.1",
         "type": "git",
         "url": "https://github.com/jjba23/olive-css"
       }

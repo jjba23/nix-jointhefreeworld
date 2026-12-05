@@ -20,16 +20,16 @@
     "balkr": {
       "flake": false,
       "locked": {
-        "lastModified": 1796399324,
-        "narHash": "sha256-o7lN+KPwPKWaMGRjFE585pZP6IGa9hx7ZeXDgRu2+s4=",
-        "ref": "refs/tags/v0.12.2",
-        "rev": "ac84576f5dc1dafd1853d8331879de62144e8d0f",
-        "revCount": 70,
+        "lastModified": 1796497518,
+        "narHash": "sha256-OvqyPjJCKAcpIxVImd8FCkucfq8cw2ZKHJR0llNK1AM=",
+        "ref": "refs/tags/v0.14.0",
+        "rev": "681a418002430fe01c817ec36f9ba74638fc3aa8",
+        "revCount": 78,
         "type": "git",
         "url": "https://github.com/jjba23/balkr"
       },
       "original": {
-        "ref": "refs/tags/v0.12.2",
+        "ref": "refs/tags/v0.14.0",
         "type": "git",
         "url": "https://github.com/jjba23/balkr"
       }

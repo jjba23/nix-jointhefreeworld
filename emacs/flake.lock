@@ -3,16 +3,16 @@
     "maak-el": {
       "flake": false,
       "locked": {
-        "lastModified": 1796047577,
-        "narHash": "sha256-IbfHJsvd4d/zquWIJ99lC2i+ypWrjEAJzSXxfCUk67c=",
-        "ref": "refs/tags/v0.10.7",
-        "rev": "c95cfb0ca06cc62ada1153445daa0626023f35fe",
-        "revCount": 45,
+        "lastModified": 1796626208,
+        "narHash": "sha256-5qQszMLctl2vDuBr1+RzkVExXZbmFRUGl7WnO2aD5Js=",
+        "ref": "refs/tags/v0.11.0",
+        "rev": "9498a6ec2d6d6ee26b860da9e67bd4570a7628d0",
+        "revCount": 49,
         "type": "git",
         "url": "https://github.com/jjba23/maak.el"
       },
       "original": {
-        "ref": "refs/tags/v0.10.7",
+        "ref": "refs/tags/v0.11.0",
         "type": "git",
         "url": "https://github.com/jjba23/maak.el"
       }

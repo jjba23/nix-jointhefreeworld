@@ -28,7 +28,7 @@
     # copy stops at v0.9.3 and its trunk still carries the stale test whose
     # failure held this pin back, so the pin is a tag rather than a branch and
     # nothing has to be held.
-    maak-el = { url = "git+https://github.com/jjba23/maak.el?ref=refs/tags/v0.10.7"; flake = false; };
+    maak-el = { url = "git+https://github.com/jjba23/maak.el?ref=refs/tags/v0.11.0"; flake = false; };
     # veritas.el is pinned to its release tag again: v0.2.7 writes the
     # `;; Version:' header default.nix reads, which the v0.2.0-v0.2.4 tags did
     # not, so the fix commit the pin used to name is released.

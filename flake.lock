@@ -54,16 +54,16 @@
     "dokgen": {
       "flake": false,
       "locked": {
-        "lastModified": 1796307676,
-        "narHash": "sha256-boqMS/SVp22/MoKVdHgyq/ngy6YcMzzUcyCQsKTm6+w=",
-        "ref": "refs/tags/v0.25.0",
-        "rev": "ddf5d900580423ddebb748d6b96092beff12252a",
-        "revCount": 156,
+        "lastModified": 1796992349,
+        "narHash": "sha256-FYuJ+ZJbsQdY6dMSq1KOHN7ZSUt+b3t+/mUPF/RNocQ=",
+        "ref": "refs/tags/v0.26.0",
+        "rev": "33aa3d785912968af710e6ce9c4aef8a3b078419",
+        "revCount": 162,
         "type": "git",
         "url": "https://github.com/jjba23/guile-dokgen"
       },
       "original": {
-        "ref": "refs/tags/v0.25.0",
+        "ref": "refs/tags/v0.26.0",
         "type": "git",
         "url": "https://github.com/jjba23/guile-dokgen"
       }

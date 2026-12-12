@@ -44,7 +44,7 @@
     # chime is gna and hasp is loka.
     araneola = { url = "git+https://github.com/jjba23/araneola?ref=refs/tags/v0.2.19"; flake = false; };
     balkr = { url = "git+https://github.com/jjba23/balkr?ref=refs/tags/v1.1.1"; flake = false; };
-    bewaking = { url = "git+https://github.com/jjba23/bewaking?ref=refs/tags/v1.0.2"; flake = false; };
+    bewaking = { url = "git+https://github.com/jjba23/bewaking?ref=refs/tags/v2.3.1"; flake = false; };
     dokgen = { url = "git+https://github.com/jjba23/guile-dokgen?ref=refs/tags/v0.26.0"; flake = false; };
     gagn = { url = "git+https://github.com/jjba23/gagn?ref=refs/tags/v0.7.2"; flake = false; };
     ggg = { url = "git+https://github.com/jjba23/ggg?ref=refs/tags/v2.4.5"; flake = false; };

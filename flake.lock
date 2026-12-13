@@ -37,16 +37,16 @@
     "bewaking": {
       "flake": false,
       "locked": {
-        "lastModified": 1797154508,
-        "narHash": "sha256-r0gVyKo7mq/sXM61GvS079kz6dusPQd1PAt+MaaDOsc=",
-        "ref": "refs/tags/v3.0.0",
-        "rev": "20ba8af597e29e5cd5dbbf186a546ed52d4ad7d1",
-        "revCount": 202,
+        "lastModified": 1797162951,
+        "narHash": "sha256-nWPM+ZSUuCjIvB5avtWvrRuPrrFKcf0Re8VqpqNX74o=",
+        "ref": "refs/tags/v3.0.1",
+        "rev": "d5c7a85367a43d128e56bbff08865515c48b4e06",
+        "revCount": 207,
         "type": "git",
         "url": "https://github.com/jjba23/bewaking"
       },
       "original": {
-        "ref": "refs/tags/v3.0.0",
+        "ref": "refs/tags/v3.0.1",
         "type": "git",
         "url": "https://github.com/jjba23/bewaking"
       }
